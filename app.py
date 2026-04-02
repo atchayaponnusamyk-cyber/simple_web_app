@@ -1,5 +1,4 @@
-from flask import Flask
-import os
+ffrom flask import Flask
 
 app = Flask(__name__)
 
@@ -8,4 +7,4 @@ def hello():
     return "<h1>Hello from your Python Web App!</h1>"
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000)
+    app.run(debug=True)

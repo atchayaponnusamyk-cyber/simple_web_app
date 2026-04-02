@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 blinker==1.9.0
 click==8.3.1
 colorama==0.4.6
@@ -8,3 +9,7 @@ Jinja2==3.1.6
 MarkupSafe==3.0.3
 packaging==26.0
 Werkzeug==3.1.7
+=======
+Flask
+gunicorn
+>>>>>>> f967be5df2a2329a0ba26cabb3c60e7bbadb557c
